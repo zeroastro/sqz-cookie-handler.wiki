@@ -1,6 +1,6 @@
 To initialise a Cookie object you can use the `new` statement, or you can create it with a JSON using the `createFromJSON` static function 
 ```
-$cookieWithNew = new Cookie( 
+$cookieWithNew = new \Sqz\CookieHandler\Cookie( 
     string NAME , 
     string VALUE [, 
     int|DateTime EXPIRATION, 
@@ -11,7 +11,7 @@ $cookieWithNew = new Cookie(
 );
 
 
-$cookieWithJson = Cookie::createFromJSON({ 
+$cookieWithJson = \Sqz\CookieHandler\Cookie::createFromJSON({ 
     "name":"NAME", 
     "value":"VALUE", 
     "expire":"EXPIRATION", 
