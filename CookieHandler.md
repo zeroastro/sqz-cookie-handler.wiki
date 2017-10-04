@@ -2,15 +2,15 @@ You can initialise the Cookie Handler with or without an encryption key as param
 To perform a data encryption it's mandatory to set up a key.
 
 ```
-$cookieHandler = new CookieHandler(); // Encryption disabled
-$cookieHandlerSecure = new CookieHandler(string ENCRYPTION_KEY); // Encryption enabled
+$cookieHandler = new \Sqz\CookieHandler\CookieHandler(); // Encryption disabled
+$cookieHandlerSecure = new \Sqz\CookieHandler\CookieHandler(string ENCRYPTION_KEY); // Encryption enabled
 ```
 
 Once the class has ben initialised, you can Save, Retrieve and Remove cookies.
 Saving a cookie using the name of an existing cookie will overwrite it.
 
 ```
-$cookieHandler->saveCookie(Cookie COOKIE);
+$cookieHandler->saveCookie(\Sqz\CookieHandler\Cookie COOKIE);
 $cookie = $cookieHandler->getCookie(string COOKIE_NAME);
 $cookieHandler->removeCookie(string COOKIE_NAME);
 ```
