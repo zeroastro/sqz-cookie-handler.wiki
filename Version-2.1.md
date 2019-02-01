@@ -35,7 +35,7 @@ The Cookie class provides getters and setters for each field.
 # CookieHandler
 
 You can initialize the Cookie Handler with encryption enabled or disabled.
-To enable the encryption, you need to pass into the constructor an instance of an object implementing `Sqz\CookieHandler\CryptographerInterface`. A simple cryptographer, `Sqz\CookieHandler\CookieCryptographer`, which uses OpenSSL, is provided with the package.
+To enable the encryption, you need to pass into the constructor an instance of an object implementing `Sqz\CookieHandler\Contracts\CryptographerInterface`. A simple cryptographer, `Sqz\CookieHandler\CookieCryptographer`, which uses OpenSSL, is provided with the package.
 
 ```
 $cookieHandler = new \Sqz\CookieHandler\CookieHandler(); // Encryption disabled
